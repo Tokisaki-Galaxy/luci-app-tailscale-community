@@ -1,0 +1,754 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: luci-app-tailscale-community\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:70
+msgid "%s failed"
+msgstr "Ошибка %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:94
+msgid "(Experimental) Reduce Memory Usage"
+msgstr "(Экспериментально) Уменьшить использование памяти"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:763
+msgid "1. Enable \"Advertise Exit Node\"."
+msgstr "1. Включите \"Анонсировать как узел выхода\"."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:745
+msgid "1. Select \"Accept Routes\" (to access remote devices)."
+msgstr "1. Выберите \"Принимать маршруты\" (для доступа к удалённым устройствам)."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:764
+msgid ""
+"2. Click \"Auto Configure Firewall\" (it forwards Tailscale traffic "
+"to WAN)."
+msgstr ""
+"2. Нажмите \"Автонастройка межсетевого экрана\" (это перенаправит трафик "
+"Tailscale в WAN)."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:746
+msgid ""
+"2. In \"Advertise Routes\", select your local subnet (to allow remote "
+"devices to access this LAN)."
+msgstr ""
+"2. В \"Анонсировать маршруты\" выберите вашу локальную подсеть (чтобы "
+"удалённые устройства могли получить доступ к этой локальной сети)."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:747
+msgid "3. Click \"Auto Configure Firewall\" (to allow traffic forwarding)."
+msgstr ""
+"3. Нажмите \"Автонастройка межсетевого экрана\" (чтобы разрешить "
+"перенаправление трафика)."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:765
+msgid ""
+"3. In the Tailscale admin console, edit this device under the route "
+"settings and approve it as an Exit Node."
+msgstr ""
+"3. В консоли администратора Tailscale отредактируйте это устройство в "
+"настройках маршрутов и одобрите его как узел выхода."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:770
+msgid "4. On the client, set this device as its exit node."
+msgstr "4. На клиенте установите это устройство как узел выхода."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:78
+msgid "Accept Routes"
+msgstr "Принимать маршруты"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:777
+msgid "Account Settings"
+msgstr "Настройки учётной записи"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:79
+msgid "Advertise Exit Node"
+msgstr "Анонсировать как узел выхода"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:678
+msgid "Advertise Routes"
+msgstr "Анонсировать маршруты"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:678
+msgid ""
+"Advertise subnet routes behind this device. Select from the detected "
+"subnets below or enter custom routes (comma-separated)."
+msgstr ""
+"Анонсировать маршруты подсетей за этим устройством. Выберите из обнаруженных "
+"подсетей ниже или введите собственные маршруты (через запятую)."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:80
+msgid "Allow LAN Access"
+msgstr "Разрешить доступ к локальной сети"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:78
+msgid "Allow accepting routes announced by other nodes."
+msgstr "Разрешить принимать маршруты, анонсированные другими узлами."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:84
+msgid "Allow connecting to this device through the SSH function of Tailscale."
+msgstr ""
+"Разрешить подключение к этому устройству через функцию SSH Tailscale."
+
+#: luci-app-tailscale-community/root/usr/share/rpcd/acl.d/luci-app-tailscale-community.json:1
+msgid "Allow user access to tailscale"
+msgstr "Разрешить пользователю доступ к Tailscale"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:230
+msgid "Another firewall reload is already running"
+msgstr "Другая перезагрузка межсетевого экрана уже выполняется"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:852
+msgid "Are you sure you want to log out?"
+msgstr "Вы уверены, что хотите выйти?"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:686
+msgid "Auto Configure Firewall"
+msgstr "Автонастройка межсетевого экрана"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:859
+msgid "Cancel"
+msgstr "Отмена"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:895
+msgid "Click Refresh to load logs."
+msgstr "Нажмите Обновить для загрузки журналов."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:803
+msgid "Click to Log out account on this device."
+msgstr "Нажмите для выхода из учётной записи на этом устройстве."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:781
+msgid "Click to get a login URL for this device."
+msgstr "Нажмите для получения URL входа для этого устройства."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:351
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:445
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:633
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:905
+msgid "Collecting data ..."
+msgstr "Сбор данных..."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:722
+msgid "Configuration committed, reloading firewall. This can take a moment."
+msgstr ""
+"Конфигурация сохранена, перезагрузка межсетевого экрана. Это может занять "
+"некоторое время."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:715
+msgid "Configuring firewall"
+msgstr "Настройка межсетевого экрана"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:879
+msgid "Confirm Logout"
+msgstr "Подтвердите выход"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:514
+msgid "Connection Info"
+msgstr "Информация о подключении"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+msgid "Controls how Tailscale DNS is handled."
+msgstr "Управляет обработкой DNS Tailscale."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:815
+msgid ""
+"Could not open a new tab. Please check if your browser or an "
+"extension blocked the pop-up."
+msgstr ""
+"Не удалось открыть новую вкладку. Проверьте, не заблокировал ли ваш "
+"браузер или расширение всплывающее окно."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:786
+msgid "Custom Login Server"
+msgstr "Пользовательский сервер входа"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:794
+msgid "Custom Login Server Auth Key"
+msgstr "Ключ авторизации пользовательского сервера входа"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+msgid "DNS Mode"
+msgstr "Режим DNS"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:93
+msgid "Daemon MTU"
+msgstr "MTU демона"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:920
+msgid "Daemon Settings"
+msgstr "Настройки демона"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:79
+msgid "Declare this device as an Exit Node."
+msgstr "Объявить это устройство узлом выхода."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:882
+msgid "Devices List"
+msgstr "Список устройств"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
+msgid "Disable Firewall Configuration"
+msgstr "Отключить настройку межсетевого экрана"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:82
+msgid "Disable SNAT"
+msgstr "Отключить SNAT"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:82
+msgid ""
+"Disable Source NAT (SNAT) for traffic to advertised routes. Most "
+"users should leave this unchecked."
+msgstr ""
+"Отключить Source NAT (SNAT) для трафика в анонсированные маршруты. "
+"Большинству пользователей следует оставить это отключённым."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
+msgid "Disable Tailscale netfilter auto-configuration (--netfilter-mode=off)."
+msgstr ""
+"Отключить автонастройку netfilter Tailscale (--netfilter-mode=off)."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:411
+msgid "Disabled"
+msgstr "Отключено"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+msgid "Disabled: system DNS only."
+msgstr "Отключено: только системный DNS."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:804
+msgid "Disconnect from Tailscale and expire current node key."
+msgstr "Отключиться от Tailscale и сделать недействительным текущий ключ узла."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:64
+msgid "Empty reply from server"
+msgstr "Пустой ответ от сервера"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:87
+msgid "Enable Peer Relay"
+msgstr "Включить Peer Relay"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:84
+msgid "Enable Tailscale SSH"
+msgstr "Включить Tailscale SSH"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:76
+msgid "Enable Tailscale Service"
+msgstr "Включить службу Tailscale"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:81
+msgid "Enable Web Interface"
+msgstr "Включить веб-интерфейс"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:76
+msgid ""
+"Enable or disable the Tailscale service. Turning it off here stops "
+"the daemon and disables autostart; turning it back on starts it again."
+msgstr ""
+"Включить или отключить службу Tailscale. Отключение здесь останавливает "
+"демон и отключает автозапуск; включение снова запускает его."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:87
+msgid ""
+"Enable this device as a Peer Relay server. Requires a public IP and "
+"an UDP port open on the router."
+msgstr ""
+"Включить это устройство как сервер Peer Relay. Требует публичного IP "
+"и открытого UDP-порта на маршрутизаторе."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:411
+msgid "Enabled"
+msgstr "Включено"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:94
+msgid ""
+"Enabling this option can reduce memory usage, but it may sacrifice "
+"some performance (set GOGC=10)."
+msgstr ""
+"Включение этой опции может уменьшить использование памяти, но может "
+"снизить производительность (устанавливает GOGC=10)."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:840
+msgid "Error"
+msgstr "Ошибка"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:332
+msgid "Error caching DERP region map: %s"
+msgstr "Ошибка кэширования карты регионов DERP: %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:335
+msgid "Error fetching DERP region map: %s"
+msgstr "Ошибка получения карты регионов DERP: %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:305
+msgid "Error reading cached DERP region map: %s"
+msgstr "Ошибка чтения кэшированной карты регионов DERP: %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:687
+msgid ""
+"Essential configuration for Subnet Routing (Site-to-Site) and Exit "
+"Node features."
+msgstr ""
+"Основная конфигурация для маршрутизации подсетей (Site-to-Site) и "
+"функций узла выхода."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:486
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:654
+msgid "Exit Node"
+msgstr "Узел выхода"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:81
+msgid ""
+"Expose a web interface on port 5252 for managing this node over "
+"Tailscale."
+msgstr ""
+"Открыть веб-интерфейс на порту 5252 для управления этим узлом через "
+"Tailscale."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:735
+msgid "Failed to configure firewall: %s"
+msgstr "Не удалось настроить межсетевой экран: %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:841
+msgid "Failed to get login URL. You may close this tab."
+msgstr "Не удалось получить URL входа. Вы можете закрыть эту вкладку."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:842
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:846
+msgid "Failed to get login URL: %s"
+msgstr "Не удалось получить URL входа: %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:914
+msgid "Failed to load logs: %s"
+msgstr "Не удалось загрузить журналы: %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:549
+msgid "Filter peers by name, IP, or OS..."
+msgstr "Фильтровать узлы по имени, IP или ОС..."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:566
+msgid "Filter:"
+msgstr "Фильтр:"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:77
+msgid "Firewall Mode"
+msgstr "Режим межсетевого экрана"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:718
+msgid "Firewall configuration already applied."
+msgstr "Конфигурация межсетевого экрана уже применена."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:219
+msgid "Firewall configuration applied."
+msgstr "Конфигурация межсетевого экрана применена."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:225
+msgid "Firewall reload failed"
+msgstr "Ошибка перезагрузки межсетевого экрана"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:642
+msgid "General Settings"
+msgstr "Общие настройки"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:511
+msgid "Hostname"
+msgstr "Имя хоста"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:758
+msgid "How to enable Exit Node?"
+msgstr "Как включить узел выхода?"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:740
+msgid "How to enable Site-to-Site?"
+msgstr "Как включить Site-to-Site?"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:782
+msgid ""
+"If the timeout is displayed, you can refresh the page and click Login "
+"again."
+msgstr ""
+"Если отображается таймаут, вы можете обновить страницу и снова нажать "
+"Вход."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:796
+msgid ""
+"If you are using custom login server but not providing an Auth Key, "
+"will redirect to the login page without pre-filling the key."
+msgstr ""
+"Если вы используете пользовательский сервер входа, но не предоставляете "
+"ключ авторизации, произойдёт перенаправление на страницу входа без "
+"предварительного заполнения ключа."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:275
+msgid "Invalid Date"
+msgstr "Неверная дата"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:842
+msgid "Invalid response from server."
+msgstr "Неверный ответ от сервера."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:688
+msgid ""
+"It binds the tailscale0 device to a firewall zone and sets up "
+"forwarding between LAN and Tailscale, plus Tailscale to WAN."
+msgstr ""
+"Привязывает устройство tailscale0 к зоне межсетевого экрана и "
+"настраивает перенаправление между локальной сетью и Tailscale, а также "
+"Tailscale в WAN."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:278
+msgid "Just now"
+msgstr "Только что"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:390
+msgid "LOGGED OUT"
+msgstr "ВЫХОД ВЫПОЛНЕН"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:517
+msgid "Last Seen"
+msgstr "Последний раз в сети"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:788
+msgid "Leave blank for default Tailscale control plane."
+msgstr ""
+"Оставьте пустым для использования по умолчанию плоскости управления "
+"Tailscale."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:908
+msgid "Loading logs"
+msgstr "Загрузка журналов"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:865
+msgid "Logging out..."
+msgstr "Выход..."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:780
+msgid "Login"
+msgstr "Вход"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:802
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:868
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:876
+msgid "Logout"
+msgstr "Выход"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:873
+msgid "Logout failed: %s"
+msgstr "Ошибка выхода: %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:889
+msgid "Logs"
+msgstr "Журналы"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+msgid "MagicDNS: Tailscale overrides resolv.conf."
+msgstr "MagicDNS: Tailscale переопределяет resolv.conf."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:690
+msgid ""
+"Masquerading and MSS Clamping (MTU fix) are enabled to keep "
+"connections stable."
+msgstr ""
+"Включены маскарадинг и MSS Clamping (исправление MTU) для поддержания "
+"стабильности соединений."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:272
+msgid "N/A"
+msgstr "Н/Д"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:401
+msgid "NOT RUNNING"
+msgstr "НЕ ЗАПУЩЕНО"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:501
+msgid "No matching peer devices found."
+msgstr "Соответствующие узлы не найдены."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:462
+msgid "No peer devices found."
+msgstr "Узлы не найдены."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:428
+msgid "No tailscale-related logs found."
+msgstr "Журналы, связанные с Tailscale, не найдены."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:655
+msgid "None"
+msgstr "Нет"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:273
+msgid "Now"
+msgstr "Сейчас"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:513
+msgid "OS"
+msgstr "ОС"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:486
+msgid "Offline"
+msgstr "Не в сети"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:486
+msgid "Online"
+msgstr "В сети"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+msgid "OpenWrt Forward"
+msgstr "Перенаправление OpenWrt"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+msgid "OpenWrt Forward: MagicDNS via dnsmasq forwarding.(Only support ts.net)"
+msgstr ""
+"Перенаправление OpenWrt: MagicDNS через перенаправление dnsmasq. "
+"(Поддерживается только ts.net)"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:62
+msgid "Operation"
+msgstr "Операция"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:787
+msgid ""
+"Optional: Specify a custom control server URL (e.g., a Headscale "
+"instance, %s)."
+msgstr ""
+"Необязательно: укажите URL пользовательского сервера управления (например, "
+"экземпляр Headscale, %s)."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:795
+msgid ""
+"Optional: Specify an authentication key for the custom control "
+"server. Leave blank if not required."
+msgstr ""
+"Необязательно: укажите ключ аутентификации для пользовательского сервера "
+"управления. Оставьте пустым, если не требуется."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:646
+msgid "Peer Relay Port"
+msgstr "Порт Peer Relay"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:392
+msgid "Please use the login button in the settings below to authenticate."
+msgstr ""
+"Пожалуйста, используйте кнопку входа в настройках ниже для аутентификации."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:825
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:831
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:865
+msgid "Please wait."
+msgstr "Пожалуйста, подождите."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:409
+msgid "RUNNING"
+msgstr "ЗАПУЩЕНО"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:515
+msgid "RX"
+msgstr "Принято"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:900
+msgid "Refresh"
+msgstr "Обновить"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:237
+msgid "Reloading firewall..."
+msgstr "Перезагрузка межсетевого экрана..."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:825
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:831
+msgid "Requesting Login URL..."
+msgstr "Запрос URL входа..."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:822
+msgid "Requesting Tailscale login URL... Please wait."
+msgstr "Запрос URL входа Tailscale... Пожалуйста, подождите."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:654
+msgid ""
+"Select an exit node from the list. If enabled, Allow LAN Access is "
+"enabled implicitly."
+msgstr ""
+"Выберите узел выхода из списка. Если включено, Разрешить доступ к "
+"локальной сети включается автоматически."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:77
+msgid ""
+"Select the firewall backend for Tailscale to use. Requires service "
+"restart to take effect."
+msgstr ""
+"Выберите бэкенд межсетевого экрана для использования Tailscale. Требуется "
+"перезапуск службы для вступления в силу."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:380
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:388
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:400
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:409
+msgid "Service Status"
+msgstr "Статус службы"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:93
+msgid ""
+"Set a custom MTU for the Tailscale daemon. Leave blank to use the "
+"default value."
+msgstr ""
+"Установите пользовательский MTU для демона Tailscale. Оставьте пустым "
+"для использования значения по умолчанию."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:83
+msgid "Shields Up"
+msgstr "Блокировать входящие подключения"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:510
+msgid "Status"
+msgstr "Статус"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:870
+msgid "Successfully logged out."
+msgstr "Успешный выход."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:381
+msgid "TAILSCALE NOT FOUND"
+msgstr "TAILSCALE НЕ НАЙДЕН"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:411
+msgid "TUN Mode"
+msgstr "Режим TUN"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:516
+msgid "TX"
+msgstr "Отправлено"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:414
+msgid "Tailnet Name"
+msgstr "Имя Tailnet"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:624
+#: luci-app-tailscale-community/root/usr/share/luci/menu.d/luci-app-tailscale-community.json:1
+msgid "Tailscale"
+msgstr "Tailscale"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:357
+msgid "Tailscale Health Check: %s"
+msgstr "Проверка состояния Tailscale: %s"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:512
+msgid "Tailscale IP"
+msgstr "IP Tailscale"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:412
+msgid "Tailscale IPv4"
+msgstr "IPv4 Tailscale"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:413
+msgid "Tailscale IPv6"
+msgstr "IPv6 Tailscale"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:821
+msgid "Tailscale Login"
+msgstr "Вход в Tailscale"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:624
+msgid ""
+"Tailscale is a mesh VPN solution that makes it easy to connect your "
+"devices securely. This configuration page allows you to manage "
+"Tailscale settings on your OpenWrt device."
+msgstr ""
+"Tailscale — это mesh VPN-решение, которое позволяет легко безопасно "
+"подключать ваши устройства. Эта страница конфигурации позволяет управлять "
+"настройками Tailscale на вашем устройстве OpenWrt."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:451
+msgid "Tailscale status error"
+msgstr "Ошибка статуса Tailscale"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:689
+msgid ""
+"The Tailscale to WAN forwarding is what lets clients send their "
+"internet traffic through this device as an Exit Node."
+msgstr ""
+"Перенаправление Tailscale в WAN позволяет клиентам отправлять свой "
+"интернет-трафик через это устройство как узел выхода."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:823
+msgid "This can take up to 30 seconds."
+msgstr "Это может занять до 30 секунд."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:853
+msgid ""
+"This will disconnect this device from your Tailnet and require you to "
+"re-authenticate."
+msgstr ""
+"Это отключит это устройство от вашего Tailnet и потребует повторной "
+"аутентификации."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:203
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:254
+msgid "Timed out waiting for the firewall reload"
+msgstr "Превышено время ожидания перезагрузки межсетевого экрана"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:647
+msgid ""
+"UDP port for the Peer Relay service. Open this port on your router "
+"firewall/NAT."
+msgstr ""
+"UDP-порт для службы Peer Relay. Откройте этот порт на межсетевом экране/NAT "
+"вашего маршрутизатора."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:305
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:332
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:335
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:735
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:846
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:873
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:914
+msgid "Unknown error"
+msgstr "Неизвестная ошибка"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:410
+msgid "Version"
+msgstr "Версия"
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:83
+msgid ""
+"When enabled, blocks all inbound connections from the Tailscale "
+"network."
+msgstr ""
+"При включении блокирует все входящие подключения из сети Tailscale."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:80
+msgid "When using the exit node, access to the local LAN is allowed."
+msgstr "При использовании узла выхода разрешён доступ к локальной сети."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:702
+msgid ""
+"You have unapplied changes. Save & Apply them first so the firewall "
+"matches the form."
+msgstr ""
+"У вас есть неприменённые изменения. Сначала сохраните и примените их, "
+"чтобы межсетевой экран соответствовал форме."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:748
+msgid ""
+"[Important] Log in to the Tailscale admin console and manually enable "
+"\"Subnet Routes\" for this device."
+msgstr ""
+"[Важно] Войдите в консоль администратора Tailscale и вручную включите "
+"\"Маршруты подсетей\" для этого устройства."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:771
+msgid ""
+"[Important] Step 3 cannot be done here: it needs your Tailscale "
+"account."
+msgstr ""
+"[Важно] Шаг 3 нельзя выполнить здесь: для этого нужна ваша учётная запись "
+"Tailscale."
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:281
+msgid "ago"
+msgstr "назад"
