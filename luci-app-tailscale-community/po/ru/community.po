@@ -1,10 +1,5 @@
-# Перевод luci-app-tailscale-community на русский язык
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-#
 msgid ""
-msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
 "Project-Id-Version: luci-app-tailscale-community\n"
 "POT-Creation-Date: 2026-01-01 00:00+0000\n"
 "PO-Revision-Date: 2026-01-01 00:00+0000\n"
@@ -757,49 +752,3 @@ msgstr ""
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:281
 msgid "ago"
 msgstr "назад"
-
-#~ msgid ""
-#~ "It automatically creates the tailscale interface, sets up firewall "
-#~ "zones for LAN <-> Tailscale forwarding,"
-#~ msgstr ""
-#~ "Автоматически создаёт интерфейс tailscale, настраивает зоны "
-#~ "межсетевого экрана для перенаправления локальная сеть <-> Tailscale,"
-
-#~ msgid ""
-#~ "and enables Masquerading and MSS Clamping (MTU fix) to ensure stable "
-#~ "connections."
-#~ msgstr ""
-#~ "и включает маскарадинг и MSS Clamping (исправление MTU) для обеспечения "
-#~ "стабильных соединений."
-
-#~ msgid "4. On the client, choose this device under \"Exit node\"."
-#~ msgstr "4. На клиенте выберите это устройство в \"Узел выхода\"."
-
-#~ msgid ""
-#~ "It creates the tailscale interface, adds it to a firewall zone, and "
-#~ "sets up forwarding between LAN, Tailscale and WAN."
-#~ msgstr ""
-#~ "Создаёт интерфейс tailscale, добавляет его в зону межсетевого экрана "
-#~ "и настраивает перенаправление между локальной сетью, Tailscale и WAN."
-
-#~ msgid ""
-#~ "Enable or disable the Tailscale service. When disabled, the service "
-#~ "will be stopped and the process will be killed."
-#~ msgstr ""
-#~ "Включить или отключить службу Tailscale. При отключении служба будет "
-#~ "остановлена, а процесс завершён."
-
-#~ msgid ""
-#~ "It creates the tailscale interface, adds it to a firewall zone, and "
-#~ "sets up forwarding between LAN and Tailscale, plus Tailscale to WAN."
-#~ msgstr ""
-#~ "Создаёт интерфейс tailscale, добавляет его в зону межсетевого экрана "
-#~ "и настраивает перенаправление между локальной сетью и Tailscale, а "
-#~ "также Tailscale в WAN."
-
-#~ msgid ""
-#~ "Configuration committed, reloading network and firewall. This can "
-#~ "take a moment."
-#~ msgstr ""
-#~ "Конфигурация сохранена, перезагрузка сети и межсетевого экрана. Это "
-#~ "может занять некоторое время."
