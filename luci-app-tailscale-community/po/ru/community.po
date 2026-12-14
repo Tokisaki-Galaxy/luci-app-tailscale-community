@@ -1,13 +1,5 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8\n"
-"Project-Id-Version: luci-app-tailscale-community\n"
-"POT-Creation-Date: 2026-01-01 00:00+0000\n"
-"PO-Revision-Date: 2026-01-01 00:00+0000\n"
-"Last-Translator: \n"
-"Language-Team: Russian\n"
-"Language: ru\n"
-"MIME-Version: 1.0\n"
-"Content-Transfer-Encoding: 8bit\n"
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:70
 msgid "%s failed"
@@ -23,15 +15,17 @@ msgstr "1. Включите \"Анонсировать как узел выхо�
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:745
 msgid "1. Select \"Accept Routes\" (to access remote devices)."
-msgstr "1. Выберите \"Принимать маршруты\" (для доступа к удалённым устройствам)."
+msgstr ""
+"1. Выберите \"Принимать маршруты\" (для доступа к удалённым "
+"устройствам)."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:764
 msgid ""
 "2. Click \"Auto Configure Firewall\" (it forwards Tailscale traffic "
 "to WAN)."
 msgstr ""
-"2. Нажмите \"Автонастройка межсетевого экрана\" (это перенаправит трафик "
-"Tailscale в WAN)."
+"2. Нажмите \"Автонастройка межсетевого экрана\" (это перенаправит "
+"трафик Tailscale в WAN)."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:746
 msgid ""
@@ -80,8 +74,9 @@ msgid ""
 "Advertise subnet routes behind this device. Select from the detected "
 "subnets below or enter custom routes (comma-separated)."
 msgstr ""
-"Анонсировать маршруты подсетей за этим устройством. Выберите из обнаруженных "
-"подсетей ниже или введите собственные маршруты (через запятую)."
+"Анонсировать маршруты подсетей за этим устройством. Выберите из "
+"обнаруженных подсетей ниже или введите собственные маршруты (через "
+"запятую)."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:80
 msgid "Allow LAN Access"
@@ -93,8 +88,7 @@ msgstr "Разрешить принимать маршруты, анонсиро
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:84
 msgid "Allow connecting to this device through the SSH function of Tailscale."
-msgstr ""
-"Разрешить подключение к этому устройству через функцию SSH Tailscale."
+msgstr "Разрешить подключение к этому устройству через функцию SSH Tailscale."
 
 #: luci-app-tailscale-community/root/usr/share/rpcd/acl.d/luci-app-tailscale-community.json:1
 msgid "Allow user access to tailscale"
@@ -138,8 +132,8 @@ msgstr "Сбор данных..."
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:722
 msgid "Configuration committed, reloading firewall. This can take a moment."
 msgstr ""
-"Конфигурация сохранена, перезагрузка межсетевого экрана. Это может занять "
-"некоторое время."
+"Конфигурация сохранена, перезагрузка межсетевого экрана. Это может "
+"занять некоторое время."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:715
 msgid "Configuring firewall"
@@ -211,8 +205,7 @@ msgstr ""
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
 msgid "Disable Tailscale netfilter auto-configuration (--netfilter-mode=off)."
-msgstr ""
-"Отключить автонастройку netfilter Tailscale (--netfilter-mode=off)."
+msgstr "Отключить автонастройку netfilter Tailscale (--netfilter-mode=off)."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:411
@@ -252,8 +245,9 @@ msgid ""
 "Enable or disable the Tailscale service. Turning it off here stops "
 "the daemon and disables autostart; turning it back on starts it again."
 msgstr ""
-"Включить или отключить службу Tailscale. Отключение здесь останавливает "
-"демон и отключает автозапуск; включение снова запускает его."
+"Включить или отключить службу Tailscale. Отключение здесь "
+"останавливает демон и отключает автозапуск; включение снова запускает "
+"его."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:87
 msgid ""
@@ -382,9 +376,9 @@ msgid ""
 "If you are using custom login server but not providing an Auth Key, "
 "will redirect to the login page without pre-filling the key."
 msgstr ""
-"Если вы используете пользовательский сервер входа, но не предоставляете "
-"ключ авторизации, произойдёт перенаправление на страницу входа без "
-"предварительного заполнения ключа."
+"Если вы используете пользовательский сервер входа, но не "
+"предоставляете ключ авторизации, произойдёт перенаправление на "
+"страницу входа без предварительного заполнения ключа."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:275
 msgid "Invalid Date"
@@ -400,8 +394,8 @@ msgid ""
 "forwarding between LAN and Tailscale, plus Tailscale to WAN."
 msgstr ""
 "Привязывает устройство tailscale0 к зоне межсетевого экрана и "
-"настраивает перенаправление между локальной сетью и Tailscale, а также "
-"Tailscale в WAN."
+"настраивает перенаправление между локальной сетью и Tailscale, а "
+"также Tailscale в WAN."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:278
 msgid "Just now"
@@ -518,16 +512,16 @@ msgid ""
 "Optional: Specify a custom control server URL (e.g., a Headscale "
 "instance, %s)."
 msgstr ""
-"Необязательно: укажите URL пользовательского сервера управления (например, "
-"экземпляр Headscale, %s)."
+"Необязательно: укажите URL пользовательского сервера управления "
+"(например, экземпляр Headscale, %s)."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:795
 msgid ""
 "Optional: Specify an authentication key for the custom control "
 "server. Leave blank if not required."
 msgstr ""
-"Необязательно: укажите ключ аутентификации для пользовательского сервера "
-"управления. Оставьте пустым, если не требуется."
+"Необязательно: укажите ключ аутентификации для пользовательского "
+"сервера управления. Оставьте пустым, если не требуется."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:646
 msgid "Peer Relay Port"
@@ -536,7 +530,8 @@ msgstr "Порт Peer Relay"
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:392
 msgid "Please use the login button in the settings below to authenticate."
 msgstr ""
-"Пожалуйста, используйте кнопку входа в настройках ниже для аутентификации."
+"Пожалуйста, используйте кнопку входа в настройках ниже для "
+"аутентификации."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:825
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:831
@@ -582,8 +577,8 @@ msgid ""
 "Select the firewall backend for Tailscale to use. Requires service "
 "restart to take effect."
 msgstr ""
-"Выберите бэкенд межсетевого экрана для использования Tailscale. Требуется "
-"перезапуск службы для вступления в силу."
+"Выберите бэкенд межсетевого экрана для использования Tailscale. "
+"Требуется перезапуск службы для вступления в силу."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:380
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:388
@@ -660,8 +655,8 @@ msgid ""
 "Tailscale settings on your OpenWrt device."
 msgstr ""
 "Tailscale — это mesh VPN-решение, которое позволяет легко безопасно "
-"подключать ваши устройства. Эта страница конфигурации позволяет управлять "
-"настройками Tailscale на вашем устройстве OpenWrt."
+"подключать ваши устройства. Эта страница конфигурации позволяет "
+"управлять настройками Tailscale на вашем устройстве OpenWrt."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:451
 msgid "Tailscale status error"
@@ -697,8 +692,8 @@ msgid ""
 "UDP port for the Peer Relay service. Open this port on your router "
 "firewall/NAT."
 msgstr ""
-"UDP-порт для службы Peer Relay. Откройте этот порт на межсетевом экране/NAT "
-"вашего маршрутизатора."
+"UDP-порт для службы Peer Relay. Откройте этот порт на межсетевом "
+"экране/NAT вашего маршрутизатора."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:305
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:332
@@ -718,8 +713,7 @@ msgstr "Версия"
 msgid ""
 "When enabled, blocks all inbound connections from the Tailscale "
 "network."
-msgstr ""
-"При включении блокирует все входящие подключения из сети Tailscale."
+msgstr "При включении блокирует все входящие подключения из сети Tailscale."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:80
 msgid "When using the exit node, access to the local LAN is allowed."
@@ -746,8 +740,8 @@ msgid ""
 "[Important] Step 3 cannot be done here: it needs your Tailscale "
 "account."
 msgstr ""
-"[Важно] Шаг 3 нельзя выполнить здесь: для этого нужна ваша учётная запись "
-"Tailscale."
+"[Важно] Шаг 3 нельзя выполнить здесь: для этого нужна ваша учётная "
+"запись Tailscale."
 
 #: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:281
 msgid "ago"
