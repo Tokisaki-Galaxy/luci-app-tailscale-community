@@ -1,0 +1,91 @@
+Package: luci-app-tailscale-community
+Version: 4.6.0-r1
+Depends: libc, tailscale, ip-full, luci-base
+Source: feeds/base/luci-app-tailscale-community
+SourceName: luci-app-tailscale-community
+Section: luci
+SourceDateEpoch: 1784877710
+URL: https://github.com/tokisaki-galaxy/luci-app-tailscale-community
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 92160
+Description:  LuCI support for Tailscale
+Filename: luci-app-tailscale-community_4.6.0-r1_all.ipk
+Size: 22787
+SHA256sum: 44cabc641b74461af4d5be332dc771d93dec8524958ae423c06b7bf631712a92
+
+Package: luci-i18n-tailscale-community-es
+Version: 0.261218.13516
+Depends: libc, luci-app-tailscale-community
+Source: feeds/base/luci-app-tailscale-community
+SourceName: luci-app-tailscale-community
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Tokisaki-Galaxy <moebest@outlook.jp>
+Architecture: all
+Installed-Size: 20480
+Description:  Translation for luci-app-tailscale-community - Español (Spanish)
+Filename: luci-i18n-tailscale-community-es_0.261218.13516_all.ipk
+Size: 5593
+SHA256sum: 09e0a977d761c3d6d8058375d78571a6e2ae54c0633961b4b59e2f713152700a
+
+Package: luci-i18n-tailscale-community-pl
+Version: 0.261218.13516
+Depends: libc, luci-app-tailscale-community
+Source: feeds/base/luci-app-tailscale-community
+SourceName: luci-app-tailscale-community
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Tokisaki-Galaxy <moebest@outlook.jp>
+Architecture: all
+Installed-Size: 20480
+Description:  Translation for luci-app-tailscale-community - Polski (Polish)
+Filename: luci-i18n-tailscale-community-pl_0.261218.13516_all.ipk
+Size: 5620
+SHA256sum: d98f99159f2026b71e2e5f353bb15b3be98b06657d327cf676233b1f3878f219
+
+Package: luci-i18n-tailscale-community-ru
+Version: 0.261218.13516
+Depends: libc, luci-app-tailscale-community
+Source: feeds/base/luci-app-tailscale-community
+SourceName: luci-app-tailscale-community
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Tokisaki-Galaxy <moebest@outlook.jp>
+Architecture: all
+Installed-Size: 30720
+Description:  Translation for luci-app-tailscale-community - Русский (Russian)
+Filename: luci-i18n-tailscale-community-ru_0.261218.13516_all.ipk
+Size: 6203
+SHA256sum: b03a8d1f4cd2f8322a46f50e26254298a2cd435737ba29799c5c23d911a30770
+
+Package: luci-i18n-tailscale-community-zh-cn
+Version: 0.261218.13516
+Depends: libc, luci-app-tailscale-community
+Source: feeds/base/luci-app-tailscale-community
+SourceName: luci-app-tailscale-community
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Tokisaki-Galaxy <moebest@outlook.jp>
+Architecture: all
+Installed-Size: 20480
+Description:  Translation for luci-app-tailscale-community - 简体中文 (Simplified Chinese)
+Filename: luci-i18n-tailscale-community-zh-cn_0.261218.13516_all.ipk
+Size: 5402
+SHA256sum: 662e55d5e983d476525f1ffde0445fe4782da511446c6c435532f548fc374733
+
+Package: luci-i18n-tailscale-community-zh-tw
+Version: 0.261218.13516
+Depends: libc, luci-app-tailscale-community
+Source: feeds/base/luci-app-tailscale-community
+SourceName: luci-app-tailscale-community
+Section: luci
+SourceDateEpoch: 1784877710
+Maintainer: Tokisaki-Galaxy <moebest@outlook.jp>
+Architecture: all
+Installed-Size: 20480
+Description:  Translation for luci-app-tailscale-community - 正體中文 (Traditional Chinese)
+Filename: luci-i18n-tailscale-community-zh-tw_0.261218.13516_all.ipk
+Size: 5389
+SHA256sum: 5e0475d2b981b687199100fdcd3ca9f25237767178c068da7282735ead657de0
+
