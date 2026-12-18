@@ -95,6 +95,30 @@ methods.get_status = {
 	}
 };
 
+methods.get_groups = {
+	call: function() {
+		let groups = [];
+		let supported = false;
+		try {
+			let init = readfile('/etc/init.d/tailscale');
+			if (init != null
+				&& index(init, 'config_get group') != -1
+				&& index(init, 'procd_set_param group') != -1)
+				supported = true;
+		} catch (e) { /* ignore */ }
+		try {
+			let raw = readfile('/etc/group');
+			if (raw != null) {
+				for (let line in split(raw, '\n')) {
+					let name = split(line, ':')[0];
+					if (name != '') push(groups, name);
+				}
+			}
+		} catch (e) { /* ignore */ }
+		return { groups: groups, supported: supported };
+	}
+};
+
 methods.get_settings = {
 	call: function() {
 		let settings = {};
