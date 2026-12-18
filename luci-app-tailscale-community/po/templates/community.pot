@@ -1,79 +1,83 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8"
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:70
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:71
 msgid "%s failed"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:94
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:98
 msgid "(Experimental) Reduce Memory Usage"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:763
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:762
 msgid "1. Enable \"Advertise Exit Node\"."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:745
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:744
 msgid "1. Select \"Accept Routes\" (to access remote devices)."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:764
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:763
 msgid ""
 "2. Click \"Auto Configure Firewall\" (it forwards Tailscale traffic "
 "to WAN)."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:746
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:745
 msgid ""
 "2. In \"Advertise Routes\", select your local subnet (to allow remote "
 "devices to access this LAN)."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:747
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:746
 msgid "3. Click \"Auto Configure Firewall\" (to allow traffic forwarding)."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:765
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:764
 msgid ""
 "3. In the Tailscale admin console, edit this device under the route "
 "settings and approve it as an Exit Node."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:770
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:769
 msgid "4. On the client, set this device as its exit node."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:78
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:79
 msgid "Accept Routes"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:777
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:800
 msgid "Account Settings"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:79
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:775
+msgid "Advanced Settings"
+msgstr ""
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:80
 msgid "Advertise Exit Node"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:678
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:677
 msgid "Advertise Routes"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:678
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:677
 msgid ""
 "Advertise subnet routes behind this device. Select from the detected "
 "subnets below or enter custom routes (comma-separated)."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:80
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:81
 msgid "Allow LAN Access"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:78
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:79
 msgid "Allow accepting routes announced by other nodes."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:84
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
 msgid "Allow connecting to this device through the SSH function of Tailscale."
 msgstr ""
 
@@ -81,597 +85,611 @@ msgstr ""
 msgid "Allow user access to tailscale"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:230
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:234
 msgid "Another firewall reload is already running"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:852
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:875
 msgid "Are you sure you want to log out?"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:686
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:685
 msgid "Auto Configure Firewall"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:859
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:882
 msgid "Cancel"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:895
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:918
 msgid "Click Refresh to load logs."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:803
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:826
 msgid "Click to Log out account on this device."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:781
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:804
 msgid "Click to get a login URL for this device."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:351
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:445
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:633
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:905
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:355
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:449
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:640
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:928
 msgid "Collecting data ..."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:722
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:721
 msgid "Configuration committed, reloading firewall. This can take a moment."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:715
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:714
 msgid "Configuring firewall"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:879
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:902
 msgid "Confirm Logout"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:514
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:518
 msgid "Connection Info"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
 msgid "Controls how Tailscale DNS is handled."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:815
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:838
 msgid ""
 "Could not open a new tab. Please check if your browser or an "
 "extension blocked the pop-up."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:786
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:809
 msgid "Custom Login Server"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:794
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:817
 msgid "Custom Login Server Auth Key"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
 msgid "DNS Mode"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:93
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:97
 msgid "Daemon MTU"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:920
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:943
 msgid "Daemon Settings"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:79
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:80
 msgid "Declare this device as an Exit Node."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:882
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:789
+msgid "Default"
+msgstr ""
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:905
 msgid "Devices List"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:90
 msgid "Disable Firewall Configuration"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:82
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:83
 msgid "Disable SNAT"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:82
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:83
 msgid ""
 "Disable Source NAT (SNAT) for traffic to advertised routes. Most "
 "users should leave this unchecked."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:90
 msgid "Disable Tailscale netfilter auto-configuration (--netfilter-mode=off)."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:411
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:415
 msgid "Disabled"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
 msgid "Disabled: system DNS only."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:804
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:827
 msgid "Disconnect from Tailscale and expire current node key."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:64
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:65
 msgid "Empty reply from server"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:87
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:91
 msgid "Enable Peer Relay"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:84
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
 msgid "Enable Tailscale SSH"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:76
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:77
 msgid "Enable Tailscale Service"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:81
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:82
 msgid "Enable Web Interface"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:76
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:77
 msgid ""
 "Enable or disable the Tailscale service. Turning it off here stops "
 "the daemon and disables autostart; turning it back on starts it again."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:87
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:91
 msgid ""
 "Enable this device as a Peer Relay server. Requires a public IP and "
 "an UDP port open on the router."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:411
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:415
 msgid "Enabled"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:94
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:98
 msgid ""
 "Enabling this option can reduce memory usage, but it may sacrifice "
 "some performance (set GOGC=10)."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:840
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:863
 msgid "Error"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:332
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:336
 msgid "Error caching DERP region map: %s"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:335
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:339
 msgid "Error fetching DERP region map: %s"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:305
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:309
 msgid "Error reading cached DERP region map: %s"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:687
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:686
 msgid ""
 "Essential configuration for Subnet Routing (Site-to-Site) and Exit "
 "Node features."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:486
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:654
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:490
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:653
 msgid "Exit Node"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:81
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:82
 msgid ""
 "Expose a web interface on port 5252 for managing this node over "
 "Tailscale."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:735
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:734
 msgid "Failed to configure firewall: %s"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:841
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:864
 msgid "Failed to get login URL. You may close this tab."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:842
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:846
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:865
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:869
 msgid "Failed to get login URL: %s"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:914
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:937
 msgid "Failed to load logs: %s"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:549
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:553
 msgid "Filter peers by name, IP, or OS..."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:566
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:570
 msgid "Filter:"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:77
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:78
 msgid "Firewall Mode"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:718
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:717
 msgid "Firewall configuration already applied."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:219
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:223
 msgid "Firewall configuration applied."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:225
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:229
 msgid "Firewall reload failed"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:642
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:649
 msgid "General Settings"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:511
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:515
 msgid "Hostname"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:758
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:757
 msgid "How to enable Exit Node?"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:740
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:739
 msgid "How to enable Site-to-Site?"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:782
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:805
 msgid ""
 "If the timeout is displayed, you can refresh the page and click Login "
 "again."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:796
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:819
 msgid ""
 "If you are using custom login server but not providing an Auth Key, "
 "will redirect to the login page without pre-filling the key."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:275
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:279
 msgid "Invalid Date"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:842
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:865
 msgid "Invalid response from server."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:688
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:687
 msgid ""
 "It binds the tailscale0 device to a firewall zone and sets up "
 "forwarding between LAN and Tailscale, plus Tailscale to WAN."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:278
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:282
 msgid "Just now"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:390
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:394
 msgid "LOGGED OUT"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:517
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:521
 msgid "Last Seen"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:788
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:811
 msgid "Leave blank for default Tailscale control plane."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:908
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:931
 msgid "Loading logs"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:865
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:888
 msgid "Logging out..."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:780
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:803
 msgid "Login"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:802
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:868
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:876
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:825
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:891
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:899
 msgid "Logout"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:873
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:896
 msgid "Logout failed: %s"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:889
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:912
 msgid "Logs"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
 msgid "MagicDNS: Tailscale overrides resolv.conf."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:690
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:689
 msgid ""
 "Masquerading and MSS Clamping (MTU fix) are enabled to keep "
 "connections stable."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:272
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:276
 msgid "N/A"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:401
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:405
 msgid "NOT RUNNING"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:501
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:505
 msgid "No matching peer devices found."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:462
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:466
 msgid "No peer devices found."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:428
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:432
 msgid "No tailscale-related logs found."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:655
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:654
 msgid "None"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:273
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:277
 msgid "Now"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:513
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:517
 msgid "OS"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:486
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:490
 msgid "Offline"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:486
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:490
 msgid "Online"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
 msgid "OpenWrt Forward"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:85
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:86
 msgid "OpenWrt Forward: MagicDNS via dnsmasq forwarding.(Only support ts.net)"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:62
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:63
 msgid "Operation"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:787
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:810
 msgid ""
 "Optional: Specify a custom control server URL (e.g., a Headscale "
 "instance, %s)."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:795
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:818
 msgid ""
 "Optional: Specify an authentication key for the custom control "
 "server. Leave blank if not required."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:646
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:788
+msgid ""
+"Optional: run tailscaled under this primary system group. The group "
+"must already exist in /etc/group. Leave blank to use the default."
+msgstr ""
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:778
 msgid "Peer Relay Port"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:392
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:396
 msgid "Please use the login button in the settings below to authenticate."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:825
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:831
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:865
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:848
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:854
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:888
 msgid "Please wait."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:409
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:787
+msgid "Primary Group"
+msgstr ""
+
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:413
 msgid "RUNNING"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:515
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:519
 msgid "RX"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:900
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:923
 msgid "Refresh"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:237
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:241
 msgid "Reloading firewall..."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:825
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:831
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:848
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:854
 msgid "Requesting Login URL..."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:822
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:845
 msgid "Requesting Tailscale login URL... Please wait."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:654
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:653
 msgid ""
 "Select an exit node from the list. If enabled, Allow LAN Access is "
 "enabled implicitly."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:77
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:78
 msgid ""
 "Select the firewall backend for Tailscale to use. Requires service "
 "restart to take effect."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:380
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:388
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:400
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:409
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:384
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:392
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:404
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:413
 msgid "Service Status"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:93
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:97
 msgid ""
 "Set a custom MTU for the Tailscale daemon. Leave blank to use the "
 "default value."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:83
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:84
 msgid "Shields Up"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:510
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:514
 msgid "Status"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:870
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:893
 msgid "Successfully logged out."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:381
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:385
 msgid "TAILSCALE NOT FOUND"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:411
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:415
 msgid "TUN Mode"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:516
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:520
 msgid "TX"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:414
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:418
 msgid "Tailnet Name"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:624
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:631
 #: luci-app-tailscale-community/root/usr/share/luci/menu.d/luci-app-tailscale-community.json:1
 msgid "Tailscale"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:357
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:361
 msgid "Tailscale Health Check: %s"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:512
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:516
 msgid "Tailscale IP"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:412
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:416
 msgid "Tailscale IPv4"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:413
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:417
 msgid "Tailscale IPv6"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:821
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:844
 msgid "Tailscale Login"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:624
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:631
 msgid ""
 "Tailscale is a mesh VPN solution that makes it easy to connect your "
 "devices securely. This configuration page allows you to manage "
 "Tailscale settings on your OpenWrt device."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:451
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:455
 msgid "Tailscale status error"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:689
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:688
 msgid ""
 "The Tailscale to WAN forwarding is what lets clients send their "
 "internet traffic through this device as an Exit Node."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:823
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:846
 msgid "This can take up to 30 seconds."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:853
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:876
 msgid ""
 "This will disconnect this device from your Tailnet and require you to "
 "re-authenticate."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:203
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:254
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:207
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:258
 msgid "Timed out waiting for the firewall reload"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:647
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:779
 msgid ""
 "UDP port for the Peer Relay service. Open this port on your router "
 "firewall/NAT."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:305
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:332
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:335
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:735
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:846
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:873
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:914
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:309
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:336
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:339
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:734
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:869
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:896
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:937
 msgid "Unknown error"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:410
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:414
 msgid "Version"
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:83
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:84
 msgid ""
 "When enabled, blocks all inbound connections from the Tailscale "
 "network."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:80
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:81
 msgid "When using the exit node, access to the local LAN is allowed."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:702
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:701
 msgid ""
 "You have unapplied changes. Save & Apply them first so the firewall "
 "matches the form."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:748
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:747
 msgid ""
 "[Important] Log in to the Tailscale admin console and manually enable "
 "\"Subnet Routes\" for this device."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:771
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:770
 msgid ""
 "[Important] Step 3 cannot be done here: it needs your Tailscale "
 "account."
 msgstr ""
 
-#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:281
+#: luci-app-tailscale-community/htdocs/luci-static/resources/view/tailscale.js:285
 msgid "ago"
 msgstr ""
