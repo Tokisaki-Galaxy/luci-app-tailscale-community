@@ -11,6 +11,7 @@ const callGetSettings = rpc.declare({ object: 'tailscale', method: 'get_settings
 const callDoLogin = rpc.declare({ object: 'tailscale', method: 'do_login', params: ['form_data'] });
 const callDoLogout = rpc.declare({ object: 'tailscale', method: 'do_logout' });
 const callGetSubroutes = rpc.declare({ object: 'tailscale', method: 'get_subroutes' });
+const callGetGroups = rpc.declare({ object: 'tailscale', method: 'get_groups' });
 const callSetupFirewall = rpc.declare({ object: 'tailscale', method: 'setup_firewall' });
 const callGetLogs = rpc.declare({ object: 'tailscale', method: 'get_logs' });
 const callSetServiceEnabled = rpc.declare({ object: 'tailscale', method: 'set_service_enabled', params: ['enabled'] });
@@ -82,7 +83,10 @@ const tailscaleSettingsConf = [
 	[form.Flag, 'nosnat', _('Disable SNAT'), _('Disable Source NAT (SNAT) for traffic to advertised routes. Most users should leave this unchecked.'), { rmempty: false }],
 	[form.Flag, 'shields_up', _('Shields Up'), _('When enabled, blocks all inbound connections from the Tailscale network.'), { rmempty: false }],
 	[form.Flag, 'ssh', _('Enable Tailscale SSH'), _('Allow connecting to this device through the SSH function of Tailscale.'), { rmempty: false }],
-	[form.ListValue, 'dns_mode', _('DNS Mode'), _('Controls how Tailscale DNS is handled.')+'<br>'+_('Disabled: system DNS only.')+'<br>'+_('MagicDNS: Tailscale overrides resolv.conf.')+'<br>'+_('OpenWrt Forward: MagicDNS via dnsmasq forwarding.(Only support ts.net)'), { values: [['disabled', _('Disabled')], ['magicdns', 'MagicDNS'], ['openwrt_forward', _('OpenWrt Forward')]], rmempty: false }],
+	[form.ListValue, 'dns_mode', _('DNS Mode'), _('Controls how Tailscale DNS is handled.')+'<br>'+_('Disabled: system DNS only.')+'<br>'+_('MagicDNS: Tailscale overrides resolv.conf.')+'<br>'+_('OpenWrt Forward: MagicDNS via dnsmasq forwarding.(Only support ts.net)'), { values: [['disabled', _('Disabled')], ['magicdns', 'MagicDNS'], ['openwrt_forward', _('OpenWrt Forward')]], rmempty: false }]
+];
+
+const tailscaleAdvancedConf = [
 	[form.Flag, 'disable_fw_config', _('Disable Firewall Configuration'), _('Disable Tailscale netfilter auto-configuration (--netfilter-mode=off).'), { rmempty: false }],
 	[form.Flag, 'enable_relay', _('Enable Peer Relay'), _('Enable this device as a Peer Relay server. Requires a public IP and an UDP port open on the router.'), { rmempty: false }]
 ];
@@ -578,9 +582,10 @@ return view.extend({
 		return Promise.all([
 			L.resolveDefault(callGetStatus(), { status: 'stopped', peers: {} }),
 			L.resolveDefault(callGetSettings(), { accept_routes: false }),
-			L.resolveDefault(callGetSubroutes(), { routes: [] })
+			L.resolveDefault(callGetSubroutes(), { routes: [] }),
+			L.resolveDefault(callGetGroups(), { groups: [], supported: false })
 		])
-		.then(function([status, settings_from_rpc, subroutes]) {
+		.then(function([status, settings_from_rpc, subroutes, groups]) {
 			return uci.load('tailscale').then(function() {
 				if (uci.get('tailscale', 'settings') === null) {
 					// No existing settings found; initialize UCI with RPC settings
@@ -612,13 +617,15 @@ return view.extend({
 					return uci.save();
 				}
 			}).then(function() {
-				return [status, settings_from_rpc, subroutes];
+				return [status, settings_from_rpc, subroutes, groups];
 			});
 		});
 	},
 
-	render ([status = {}, settings = {}, subroutes_obj]) {
+	render ([status = {}, settings = {}, subroutes_obj, groups_obj]) {
 		const subroutes = (subroutes_obj && subroutes_obj.routes) ? subroutes_obj.routes : [];
+		const groups = (groups_obj && Array.isArray(groups_obj.groups)) ? groups_obj.groups : [];
+		const groupsSupported = groups_obj?.supported === true;
 
 		let s;
 		map = new form.Map('tailscale', _('Tailscale'), _('Tailscale is a mesh VPN solution that makes it easy to connect your devices securely. This configuration page allows you to manage Tailscale settings on your OpenWrt device.'));
@@ -642,14 +649,6 @@ return view.extend({
 		s.tab('general', _('General Settings'));
 
 		defTabOpts(s, 'general', tailscaleSettingsConf, { optional: false });
-
-		const relayPort = s.taboption('general', form.Value, 'relay_server_port', _('Peer Relay Port'),
-			_('UDP port for the Peer Relay service. Open this port on your router firewall/NAT.')
-		);
-		relayPort.datatype = 'port';
-		relayPort.placeholder = '40000';
-		relayPort.rmempty = false;
-		relayPort.depends('enable_relay', '1');
 
 		const en = s.taboption('general', form.ListValue, 'exit_node', _('Exit Node'), _('Select an exit node from the list. If enabled, Allow LAN Access is enabled implicitly.'));
 		en.value('', _('None'));
@@ -772,6 +771,30 @@ return view.extend({
 				])
 			]);
 		};
+
+		s.tab('advanced', _('Advanced Settings'));
+		defTabOpts(s, 'advanced', tailscaleAdvancedConf, { optional: false });
+
+		const relayPort = s.taboption('advanced', form.Value, 'relay_server_port', _('Peer Relay Port'),
+			_('UDP port for the Peer Relay service. Open this port on your router firewall/NAT.')
+		);
+		relayPort.datatype = 'port';
+		relayPort.placeholder = '40000';
+		relayPort.rmempty = false;
+		relayPort.depends('enable_relay', '1');
+
+		if (groupsSupported) {
+			const groupSel = s.taboption('advanced', form.ListValue, 'group', _('Primary Group'),
+				_('Optional: run tailscaled under this primary system group. The group must already exist in /etc/group. Leave blank to use the default.'));
+			groupSel.value('', _('Default'));
+			groups.forEach(function(name) {
+				groupSel.value(name, name);
+			});
+			const currentGroup = uci.get('tailscale', 'settings', 'group');
+			if (currentGroup && groups.indexOf(currentGroup) === -1)
+				groupSel.value(currentGroup, currentGroup);
+			groupSel.rmempty = true;
+		}
 
 		// Create the account settings
 		s.tab('account', _('Account Settings'));
