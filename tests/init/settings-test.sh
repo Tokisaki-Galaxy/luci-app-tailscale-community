@@ -291,6 +291,32 @@ test_daemon_option_change_restarts_once() {
 	assert_call_count "tailscale start" 0
 }
 
+test_group_change_restarts_once() {
+	setup
+	echo 1 > "$DAEMON_RUNNING"
+	set_option service_enabled 1
+	set_option group tsdns
+
+	handle_service_state
+	: > "$CALLS"
+
+	set_option group othergrp
+	handle_service_state
+	assert_call_count "tailscale restart" 1
+	assert_call_count "tailscale start" 0
+}
+
+test_unset_group_keeps_legacy_signature() {
+	setup
+	echo 1 > "$DAEMON_RUNNING"
+	set_option service_enabled 1
+	echo "nftables|41641|/etc/tailscale/tailscaled.state|1|1" > "$DAEMON_SIG_FILE"
+
+	handle_service_state
+	assert_call_count "tailscale restart" 0
+	assert_call_count "tailscale start" 0
+}
+
 test_apply_never_starts_a_stopped_daemon() {
 	setup
 	echo 1 > "$DAEMON_RUNNING"
@@ -1053,6 +1079,8 @@ for t in \
 	test_second_apply_leaves_running_daemon_alone \
 	test_first_apply_without_state_files \
 	test_daemon_option_change_restarts_once \
+	test_group_change_restarts_once \
+	test_unset_group_keeps_legacy_signature \
 	test_apply_never_starts_a_stopped_daemon \
 	test_disable_requires_armed_request \
 	test_first_disable_without_state_file_stops \
