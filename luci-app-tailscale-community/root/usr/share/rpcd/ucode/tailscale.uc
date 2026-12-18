@@ -71,6 +71,8 @@ methods.get_status = {
 				if (status_data?.Peer) {
 					for (let p in status_data.Peer) {
 						let peer = status_data.Peer[p];
+						// Hide peers owned by a shared-to user, matching 'tailscale status'.
+						if (peer?.ShareeNode) continue;
 						peer_map[peer.ID] = {
 							ip: join('<br>', peer?.TailscaleIPs || []),
 							hostname: split(peer?.DNSName || '', '.')[0] || peer?.HostName || '',
